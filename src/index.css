@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@theme{--color-ink:#0a1120;--color-panel:#0f1a2e;--color-line:#1c2a44;--color-mut:#8a9bb5;--color-teal:#2dd4bf;--color-ok:#34d399;--color-mod:#f2b24a;--color-high:#f0605d}
+:root{--fg:#dbe4f0}
+
+/* Thème selon l'activité (programmation = thème par défaut) */
+html[data-theme="reading"]{--color-ink:#17130f;--color-panel:#221c16;--color-line:#3a3027;--color-mut:#b5a794;--color-teal:#e3b365;--fg:#f0e4d2}
+html[data-theme="typing"]{--color-ink:#0e1318;--color-panel:#161d25;--color-line:#263240;--color-mut:#93a3b5}
+html[data-theme="video"]{--color-ink:#04060a;--color-panel:#090d14;--color-line:#141b27;--color-mut:#7a889c;--color-teal:#7aa7ff;--fg:#c5cfdd}
+
+body{margin:0;background:var(--color-ink);color:var(--fg);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body,aside,header,section,select,input{transition:background-color .6s,border-color .6s,color .6s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

@@ -1,0 +1,26 @@
+{
+"meta":{"description":"Simulated context records (no physical sensors)","version":1},
+"scenarios":[
+{"id": 1, "timestamp": "2026-03-10T08:30:00", "durationMin": 5, "posture": "good", "activity": "programming", "brightness": "normal", "sinceBreakMin": 5},
+{"id": 2, "timestamp": "2026-03-10T08:50:00", "durationMin": 25, "posture": "good", "activity": "programming", "brightness": "normal", "sinceBreakMin": 25},
+{"id": 3, "timestamp": "2026-03-10T09:15:00", "durationMin": 50, "posture": "good", "activity": "typing", "brightness": "normal", "sinceBreakMin": 50},
+{"id": 4, "timestamp": "2026-03-10T09:40:00", "durationMin": 75, "posture": "bad", "activity": "typing", "brightness": "normal", "sinceBreakMin": 75},
+{"id": 5, "timestamp": "2026-03-10T10:05:00", "durationMin": 100, "posture": "bad", "activity": "reading", "brightness": "low", "sinceBreakMin": 100},
+{"id": 6, "timestamp": "2026-03-10T10:20:00", "durationMin": 115, "posture": "good", "activity": "reading", "brightness": "normal", "sinceBreakMin": 5},
+{"id": 7, "timestamp": "2026-03-10T10:45:00", "durationMin": 140, "posture": "good", "activity": "programming", "brightness": "normal", "sinceBreakMin": 30},
+{"id": 8, "timestamp": "2026-03-10T11:10:00", "durationMin": 165, "posture": "good", "activity": "video", "brightness": "high", "sinceBreakMin": 55},
+{"id": 9, "timestamp": "2026-03-10T11:30:00", "durationMin": 185, "posture": "bad", "activity": "video", "brightness": "high", "sinceBreakMin": 75},
+{"id": 10, "timestamp": "2026-03-10T11:50:00", "durationMin": 205, "posture": "bad", "activity": "reading", "brightness": "low", "sinceBreakMin": 95},
+{"id": 11, "timestamp": "2026-03-10T12:05:00", "durationMin": 220, "posture": "bad", "activity": "reading", "brightness": "low", "sinceBreakMin": 110},
+{"id": 12, "timestamp": "2026-03-10T13:30:00", "durationMin": 5, "posture": "good", "activity": "programming", "brightness": "normal", "sinceBreakMin": 5},
+{"id": 13, "timestamp": "2026-03-10T14:00:00", "durationMin": 35, "posture": "good", "activity": "programming", "brightness": "normal", "sinceBreakMin": 35},
+{"id": 14, "timestamp": "2026-03-10T14:30:00", "durationMin": 65, "posture": "good", "activity": "typing", "brightness": "normal", "sinceBreakMin": 65},
+{"id": 15, "timestamp": "2026-03-10T15:00:00", "durationMin": 95, "posture": "bad", "activity": "typing", "brightness": "normal", "sinceBreakMin": 95},
+{"id": 16, "timestamp": "2026-03-10T15:20:00", "durationMin": 115, "posture": "bad", "activity": "video", "brightness": "low", "sinceBreakMin": 115},
+{"id": 17, "timestamp": "2026-03-10T15:30:00", "durationMin": 125, "posture": "good", "activity": "reading", "brightness": "normal", "sinceBreakMin": 5},
+{"id": 18, "timestamp": "2026-03-10T16:00:00", "durationMin": 155, "posture": "good", "activity": "reading", "brightness": "high", "sinceBreakMin": 35},
+{"id": 19, "timestamp": "2026-03-10T16:30:00", "durationMin": 185, "posture": "bad", "activity": "reading", "brightness": "high", "sinceBreakMin": 65},
+{"id": 20, "timestamp": "2026-03-10T17:00:00", "durationMin": 215, "posture": "bad", "activity": "programming", "brightness": "low", "sinceBreakMin": 95},
+{"id": 21, "timestamp": "2026-03-10T17:20:00", "durationMin": 235, "posture": "bad", "activity": "video", "brightness": "low", "sinceBreakMin": 115},
+{"id": 22, "timestamp": "2026-03-10T17:30:00", "durationMin": 240, "posture": "good", "activity": "typing", "brightness": "normal", "sinceBreakMin": 0}
+]}

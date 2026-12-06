@@ -1,0 +1,10 @@
+import BreakPanel from '../components/BreakPanel';
+import {useSim} from '../store/simulationStore';import {Card,Metric} from '../components/ui';import {LABEL,LV} from '../utils/format';
+export default function Overview(){
+ const c=useSim(s=>s.scenarios[s.index]),r=useSim(s=>s.result)!,L=LV[r.level];
+ const why=r.fired.length?`Score ${r.score}/100: ${r.fired.map(f=>`${f.label.toLowerCase()} (+${f.points})`).join(', ')}.`:'No fatigue factor is active in the current context.';
+ return <div className="space-y-6"><h1 className="text-2xl font-semibold">Overview</h1><BreakPanel/>
+  <Card className={`border ${L.bd}`}><div className="flex flex-wrap items-end justify-between gap-4"><div><div className="text-sm text-mut">Estimated fatigue</div><div className={`text-5xl font-semibold ${L.text}`}>{r.score}<span className="text-lg text-mut">/100</span></div><div className={`mt-1 text-sm ${L.text}`}>{r.adaptation.label}</div></div>
+   <div className="w-full max-w-md"><div className="relative h-2 rounded bg-line"><div className={`h-2 rounded transition-all duration-500 ${L.bar}`} style={{width:`${r.score}%`}}/><i className="absolute -top-1 h-4 w-px bg-mut" style={{left:'35%'}}/><i className="absolute -top-1 h-4 w-px bg-mut" style={{left:'65%'}}/></div><p className="mt-3 text-sm text-mut">{why}</p></div></div></Card>
+  <div className="grid grid-cols-2 gap-3 lg:grid-cols-3"><Metric label="Screen time" value={LABEL.val('durationMin',c.durationMin)}/><Metric label="Since last break" value={LABEL.val('sinceBreakMin',c.sinceBreakMin)}/><Metric label="Activity" value={LABEL.val('activity',c.activity)}/><Metric label="Posture" value={LABEL.val('posture',c.posture)}/><Metric label="Brightness" value={LABEL.val('brightness',c.brightness)}/><Metric label="Triggered rules" value={String(r.fired.length)}/></div>
+  <Card title="Top recommendations">{r.recos.length?<ul className="space-y-2">{r.recos.slice(0,3).map(x=><li key={x.key} className="text-sm"><b>{x.title}</b> <span className="text-mut">· {x.reason}</span></li>)}</ul>:<p className="text-sm text-mut">Conditions are comfortable. No action needed.</p>}</Card></div>}
